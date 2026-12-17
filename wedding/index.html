@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>南京婚礼手册</title>
+    <style>
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 20px;
+  border: 1px solid #ddd7ca;
+  border-radius: 12px;
+}
+table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  background: #fffdf8;
+}
+th, td {
+  padding: 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #ddd7ca;
+}
+thead th {
+  background: #254837;
+  color: white;
+}
+tbody th {
+  min-width: 100px;
+  background: #eeeae1;
+}
+textarea { box-sizing: border-box; }
+
+body {
+  background: #f6f3ec;
+  color: #284536;
+  font: 16px/1.7 system-ui;
+  margin: 0;
+}
+header,
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 24px;
+}
+header {
+  padding-top: 44px;
+  border-bottom: 1px solid #ccd3c6;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: 600;
+}
+h1 {
+  font-size: 42px;
+}
+h2 {
+  font-size: 24px;
+  margin: 18px 0 12px;
+}
+h3 {
+  font-size: 20px;
+}
+strong {
+  font: 600 34px Georgia;
+  color: #8b523c;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+article {
+  background: #fffdf8;
+  border: 1px solid #ddd7ca;
+  border-radius: 14px;
+  padding: 20px;
+}
+p {
+  margin: 8px 0;
+}
+hr {
+  margin: 15px 0;
+}
+summary,
+button {
+  cursor: pointer;
+}
+details {
+  border-top: 1px solid #ddd7ca;
+  padding-top: 10px;
+}
+textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #bac8bc;
+  padding: 8px;
+  margin: 8px 0;
+}
+button {
+  background: #254837;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; max-width: 1120px; margin: 0 auto; padding: 8px 16px; background: #f6f3ec; border-bottom: 1px solid #ddd7ca; }
+.tab { border: 0; background: #eeeae1; color: #53675a; padding: 9px; border-radius: 9px; font-weight: 650; }
+.tab.active { background: #254837; color: white; }
+.tab-panel { display: none; }
+.tab-panel.active, .shared-panel { display: block; }
+.cost-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cost-summary.three { grid-template-columns: repeat(3, 1fr); }
+.budget-table-wrap { margin-top: 14px; border: 1px solid #ddd7ca; border-radius: 12px; overflow: hidden; }
+.budget-table { min-width: 0; width: 100%; table-layout: fixed; font-size: 14px; }
+.budget-table th, .budget-table td { padding: 12px 8px; text-align: right; }
+.budget-table th:first-child { text-align: left; width: 46%; }
+.budget-table tbody th { background: #fffdf8; }
+.budget-table small { display: block; font-size: 10px; color: #68786d; font-weight: 400; }
+.budget-total th, .budget-total td { font-weight: 750; background: #eeeae1; }
+.compact-budget th, .compact-budget td { padding-top: 8px; padding-bottom: 8px; }
+.group-row th { padding: 5px 8px; background: #e4e8df !important; color: #53675a; font-size: 11px; letter-spacing: .08em; }
+.cost-summary article { padding: 14px; }
+.cost-summary strong { display: block; font-size: 25px; margin: 4px 0; }
+.cost-summary small, .cost-list small { display: block; color: #68786d; }
+.cost-list { display: grid; gap: 8px; }
+.cost-list article { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 14px; }
+.cost-price { text-align: right; font-weight: 750; font-size: 20px; color: #8b523c; }
+.cost-price small { font-size: 11px; font-weight: 400; color: #68786d; }
+@media (max-width: 420px) { .cost-summary { grid-template-columns: 1fr; } }
+
+/* Compact first-screen comparison; details keep the full source information. */
+header { padding: 14px 16px 10px; }
+header h1 { font: 650 23px/1.3 system-ui; margin: 3px 0; }
+header small, header p { font-size: 12px; margin: 2px 0; }
+main { padding: 12px 16px 28px; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.section-heading h2 { margin: 0; font: 650 17px/1.4 system-ui; }
+.section-heading span { font-size: 12px; color: #68786d; }
+.overview { max-width: 850px; margin: 0 auto 14px; }
+.quick-table { min-width: 0; width: 100%; table-layout: fixed; font-size: 13px; line-height: 1.4; border: 1px solid #ddd7ca; }
+.quick-table th, .quick-table td { min-width: 0; padding: 9px 5px; text-align: center; vertical-align: middle; overflow-wrap: anywhere; }
+.quick-table th:first-child { width: 19%; }
+.quick-table thead th { font-weight: 600; }
+.quick-table tbody th { font-size: 12px; font-weight: 500; }
+.quick-table small { display: block; font-size: 10px; line-height: 1.4; margin-top: 3px; color: #677267; }
+.quick-table .price-row td { font-size: 17px; font-weight: 700; color: #8b523c; white-space: nowrap; }
+.quick-table .pending { color: #a65e26; }
+.quick-note { font-size: 10px; line-height: 1.5; color: #68786d; margin: 7px 0 0; }
+.more { border: 1px solid #ddd7ca; border-radius: 12px; padding: 0 12px; background: #eeeae1; }
+.more > summary { min-height: 44px; display: list-item; align-content: center; font-size: 14px; font-weight: 600; }
+.more[open] { padding-bottom: 12px; }
+@media (min-width: 700px) {
+  .quick-table { font-size: 16px; }
+  .quick-table th, .quick-table td { padding: 13px; }
+  .quick-table small, .quick-note { font-size: 12px; }
+  .quick-table tbody th { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  main { padding-left: 10px; padding-right: 10px; }
+  .quick-table { font-size: 12px; }
+  .quick-table .price-row td { font-size: 16px; }
+}
+
+</style>
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <small>南京 · 2027 秋季婚礼</small>
+        <h1>婚宴筹备手册</h1>
+        <p>10桌晚宴　/　更新于 2026.12.17</p>
+      </header>
+      <nav class="tabs" aria-label="婚礼手册页面">
+        <button class="tab active" type="button" data-tab="hotels">酒店</button>
+        <button class="tab" type="button" data-tab="costs">费用</button>
+      </nav>
+      <main>
+        <section class="tab-panel active" data-panel="hotels">
+<section class="overview" aria-label="三家关键对比">
+          <div class="section-heading"><h2>三家，一眼看清</h2><span>按10桌晚宴</span></div>
+          <table class="quick-table">
+            <thead><tr><th scope="col">项目</th><th scope="col">牛首山<br>希尔顿</th><th scope="col">滨江<br>铂尔曼</th><th scope="col">华泰<br>万丽</th></tr></thead>
+            <tbody>
+              <tr class="price-row"><th scope="row">每桌</th><td>¥4,299<small>指定档期</small></td><td>¥4,200</td><td>¥4,399</td></tr>
+              <tr><th scope="row">目标套餐</th><td>4299元套餐<small>具体款式待选</small></td><td><b>4200元 B套</b><small>倾向选择 · 未签订</small></td><td>4399元套餐<small>具体款式待选</small></td></tr>
+              <tr><th scope="row">10桌餐费</th><td>4.30万<small>42,990元</small></td><td>4.20万</td><td>4.40万<small>43,990元</small></td></tr>
+              <tr><th scope="row">草坪</th><td>+5,000<small>国庆报价</small></td><td>无</td><td>无</td></tr>
+              <tr><th scope="row">套房</th><td>1间豪华套房<small>已确认可接亲 · 第2间申请中</small></td><td>1间50㎡套房<small>第2间申请中</small></td><td>1间行政套房<small>由豪华套房升级 · 含双早</small></td></tr>
+              <tr><th scope="row">酒水</th><td>待确认</td><td>额外红酒1瓶<small>每桌；畅饮待批</small></td><td>红酒1瓶/桌<small>3小时可乐/雪碧无限畅饮</small></td></tr>
+              <tr><th scope="row">可选档期</th><td>9/11、9/18<br>9/25、9/26<br>10/2、10/3<br>10/4、10/7<small>4299报价档期<br>厅＋草坪待核</small></td><td>9/25、10/4<br>10/7、10/10<small class="pending">10/24、10/31待定</small><small>原菜单4000可做<br>新版菜单4200</small></td><td>9/11、9/18<br>9/25、10/23<small>均周六 · 4399<br>余位待复核</small></td></tr>
+              <tr><th scope="row">目标档期</th><td><b>10/3 周日</b><small>2027年 · 尚未预订</small></td><td><b>10/10 周日</b><small>2027年 · 尚未预订</small></td><td>待定</td></tr>
+              <tr><th scope="row">位置/时间</th><td>远<small>目标10/3周日<br>国庆宾客时间较方便；住宿/出行成本需留预算</small></td><td>近<small>目标10/10周日<br>次日工作安排需考虑</small></td><td>居中<small>目标日期待定</small></td></tr>
+              <tr><th scope="row">婚房/布置</th><td>豪华套房接亲<small>特色婚房布置已确认</small></td><td>特色婚房布置<small>已包含 · 新娘化妆间；第2间套房申请中</small></td><td>特色婚房布置<small>新娘化妆间</small></td></tr>
+              <tr><th scope="row">待争取</th><td>大观厅<small>＋第2间套房</small></td><td>第2间套房＋畅饮</td><td>关键权益基本明确</td></tr>
+            </tbody>
+          </table>
+          <p class="quick-note">*万丽酒水见套餐，最终待确认。牛首国庆餐费＋草坪47,990元。橙色为待批；具体条件见下方。</p>
+        </section>
+        <details class="more"><summary>展开完整报价、菜单与档期</summary>
+        <h2>酒店方案</h2>
+        <div class="cards">
+          <article>
+            <h3>南京滨江铂尔曼</h3>
+            <strong>¥42,000</strong>
+            <p>最新报价4200元/桌 · 无草坪 · 2间小套房申请中</p>
+            <details>
+              <summary>档期与报价说明</summary>
+              <p>
+                最新菜单印价4288元，销售报价4200元。A、B套可等价调整；波士顿龙虾每桌1.3斤，鲍鱼每桌10只十头鲍，海参切丝，每桌约半斤（销售反馈），整只海参无法提供。每桌额外赠1瓶红酒已争取到，特色婚房布置已包含；软饮畅饮及第2间套房申请中。可选档期：2027年9月25日、10月4日、7日、10日；10月24日、31日待确定。原4000元菜单可做，新版菜单报价4200元；最终所选日期与新版菜单价格一并书面确认。
+              </p>
+            </details>
+          </article>
+          <article>
+            <h3>南京华泰万丽</h3>
+            <strong>¥43,990</strong>
+            <p>普通周六 · 无草坪 · 赠1晚套房含双早</p>
+            <details>
+              <summary>档期与报价说明</summary>
+              <p>
+                4399元/桌，员工优惠不可叠加。9月11日、18日、25日和10月23日均为周六。婚宴权益包括3小时可乐/雪碧无限畅饮、每桌1瓶精选红酒、新娘化妆间、特色婚房布置、停车免费、试菜8折（6人及以下）、酒店自有大屏5折、4套当季下午茶等；原赠豪华套房已升级为行政套房，含次日双人自助早餐。额外客房650元含双早，可申请尚未获批。
+              </p>
+            </details>
+          </article>
+          <article>
+            <h3>南京牛首山希尔顿</h3>
+            <strong>¥47,990</strong>
+            <p>国庆优惠方案含草坪 · 赠1间豪华套房</p>
+            <details>
+              <summary>档期与报价说明</summary>
+              <p>
+                烟岚厅优惠4299元/桌，9月11日、18日、25日、26日可申请此餐标。国庆曾提供10月2日、3日、4日、7日，草坪5000元，无进场费；厅和草坪同步可用需最终确认。10月10日明确报价4999元/桌。目标档期为2027年10月3日（周日），尚未预订。正争取优惠价换大观厅及增加1间套房，销售表示与领导沟通后回复，尚未获批；大观厅此前12桌起订或达相应低消。
+              </p>
+            </details>
+          </article>
+        </div>
+        <h2>三家酒店最新对比</h2>
+        <p>按10桌计算，金额以已沟通报价为准。手机可左右滑动表格。</p>
+        <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">项目</th><th scope="col">南京滨江铂尔曼</th><th scope="col">南京华泰万丽</th><th scope="col">南京牛首山希尔顿</th></tr></thead><tbody>
+<tr><th scope="row">餐标</th><td>4200元/桌（菜单印价4288元）</td><td>4399元/桌，员工优惠不叠加</td><td>指定档期4299元；国庆后周末4999元</td></tr>
+<tr><th scope="row">10桌餐费</th><td>42,000元</td><td>43,990元</td><td>42,990元 / 49,990元</td></tr>
+<tr><th scope="row">草坪</th><td>无</td><td>无</td><td>国庆5000元；9月同价待确认</td></tr>
+<tr><th scope="row">餐费＋草坪</th><td>42,000元</td><td>43,990元</td><td>国庆优惠47,990元；其他日期草坪价待确认</td></tr>
+<tr><th scope="row">赠送套房</th><td>两间小套房申请中</td><td>1晚套房含双早；行政套房升级待落实</td><td>1间豪华套房已答复；再加1间申请中</td></tr>
+<tr><th scope="row">酒水</th><td>每桌额外1瓶红酒；软饮畅饮申请中</td><td>每桌1瓶红酒、3小时软饮畅饮见套餐，最终权益待确认</td><td>待补充</td></tr>
+<tr><th scope="row">额外客房</th><td>待确认</td><td>约10间可申请650元/间含双早，待审批</td><td>暂未获赠，付费价格待问</td></tr>
+<tr><th scope="row">宴会厅</th><td>待补厅名</td><td>待补厅名</td><td>烟岚厅；同价换大观厅申请中</td></tr>
+<tr><th scope="row">菜单进展</th><td>目标4200元B套，未签订。波士顿龙虾每桌1.3斤；十头鲍每桌10只；切丝海参每桌约半斤，无法提供整只。AB可等价调换</td><td>4699元菜单按4399元报价，规格待确认</td><td>4299元两套菜单已收到</td></tr>
+<tr><th scope="row">下一步</th><td>重点跟进两间套房及畅饮；确认最终菜单与档期</td><td>升级权益、客房价及可用档期</td><td>大观厅、第二套房、草坪价及场地可用性</td></tr>
+</tbody></table></div>
+        <h2>2027年可选档期</h2>
+        <div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">酒店与报价</th><th scope="col">日期与星期</th><th scope="col">确认状态</th></tr></thead><tbody>
+<tr><th scope="row">滨江铂尔曼</th><td>可选：9/25 周六、10/4 周一、10/7 周四、10/10 周日<br>待确定：10/24 周日、10/31 周日</td><td>原菜单4000元可做；新版菜单报价4200元。目标日期2027年10月10日（周日），尚未预订；最终日期与新版报价一并确认</td></tr>
+<tr><th scope="row">华泰万丽</th><td>9/11 周六、9/18 周六、9/25 周六、10/23 周六</td><td>此前提供可选日期，需复核余位</td></tr>
+<tr><th scope="row">牛首山希尔顿 · 4299元</th><td>9/11 周六、9/18 周六、9/25 周六、9/26 周日；10/2 周六、10/3 周日、10/4 周一、10/7 周四</td><td>9月为最新餐标答复；国庆为此前方案，需确认厅与草坪同步可用</td></tr>
+<tr><th scope="row">牛首山希尔顿 · 4999元</th><td>10/10 周日</td><td>销售已单独确认此餐标，草坪费用需另确认</td></tr>
+</tbody></table></div>
+        <p>星期按公历标注，2027年法定放假与调休安排待官方公布。</p>
+        </details>
+        </section>
+        <section class="tab-panel" data-panel="costs">
+          <div class="cost-summary three">
+            <article><small>整体预算</small><strong>¥65,453</strong><p>确定＋待确定预估</p></article>
+            <article><small>已确定</small><strong>¥7,580</strong><p>婚纱照</p></article>
+            <article><small>待确定预估</small><strong>¥57,873</strong><p>酒店＋四大金刚</p></article>
+          </div>
+          <div class="budget-table-wrap">
+            <table class="budget-table compact-budget">
+              <thead><tr><th>花费项</th><th>预估花销</th><th>确定花销</th></tr></thead>
+              <tbody>
+                <tr class="group-row"><th colspan="3">婚宴</th></tr>
+                <tr><th>酒店餐费<small>三家当前10桌报价均值</small></th><td>¥42,993</td><td>—</td></tr>
+                <tr class="group-row"><th colspan="3">婚纱照</th></tr>
+                <tr><th>婚纱照<small>7880 − 300</small></th><td>—</td><td>¥7,580</td></tr>
+                <tr class="group-row"><th colspan="3">四大金刚</th></tr>
+                <tr><th>婚礼摄影<small>7900 − 200 · 尚未确定</small></th><td>¥7,700</td><td>—</td></tr>
+                <tr><th>司仪<small>当前参考报价</small></th><td>¥3,200</td><td>—</td></tr>
+                <tr><th>跟妆<small>当前全天跟妆报价</small></th><td>¥3,980</td><td>—</td></tr>
+                <tr class="budget-total"><th>合计</th><td>¥57,873</td><td>¥7,580</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="quick-note">酒店餐费均值按当前三家10桌主报价：牛首山42,990、铂尔曼42,000、华泰万丽43,990，平均约42,993元。婚礼摄影、司仪、跟妆目前均按预估记录，确定后再转入确定花销。</p>
+        </section>
+        <section class="shared-panel">
+        <h2>人员报价</h2>
+        <article>
+          <b>袁奇 · 全天跟妆　¥3,980</b>
+          <p>
+            含助理、早晚两次全妆及家人妆发。试妆600元，确定后计入总价；订金1000元。国庆是否同价待确认。
+          </p>
+          <hr />
+          <b>周旭东 · 婚礼主持　¥3,200</b>
+          <p>
+            2026年参考价，户外仪式另加500元，2027年价格待确认。摄影、摄像尚无报价。
+          </p>
+        </article>
+        <h2>沟通备忘</h2>
+        <article>
+          <p>铂尔曼：目标2027年10月10日、4200元B套，未签订。较4000元B套每桌加200元（5%），10桌加2000元；海味改为切丝海参约半斤、天鹅贝改为10只十头鲍，龙虾原B套已有，不计入升级。当前倾向接受加价，重点争取两间小套房和软饮畅饮，最终菜单、档期及含税服务费书面确认。牛首山：目标2027年10月3日（周日），跟进4299元餐标＋5000元草坪方案下换大观厅及第二间套房，等待销售申请回复。</p>
+          <label for="note">最新跟进（仅保存在本设备）</label
+          ><textarea id="note" placeholder="记录新报价或档期"></textarea
+          ><button id="save">保存记录</button> <span role="status"></span>
+        </article>
+        </section>
+      </main>
+    </div>
+    <script>
+const tabs=document.querySelectorAll('.tab');const panels=document.querySelectorAll('.tab-panel');tabs.forEach(tab=>tab.addEventListener('click',()=>{const target=tab.dataset.tab;tabs.forEach(item=>item.classList.toggle('active',item===tab));panels.forEach(panel=>panel.classList.toggle('active',panel.dataset.panel===target))}));const note=document.querySelector('#note');const status=document.querySelector('[role=status]');try{note.value=localStorage.getItem('njWeddingNote')||''}catch{}document.querySelector('#save').addEventListener('click',()=>{if(!note.value.trim()){status.textContent='请先填写记录';return}try{localStorage.setItem('njWeddingNote',note.value);status.textContent='已保存'}catch{status.textContent='当前浏览器无法保存'}});
+</script>
+  </body>
+</html>
+
